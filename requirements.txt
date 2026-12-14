@@ -1,0 +1,4 @@
+groq
+edge-tts
+streamlit
+python-dotenv
